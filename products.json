@@ -53,6 +53,20 @@
       "sub": [
         { "label": "네이버 클립 영상", "url": "https://naver.me/5vJ80aFq", "icon": "play" }
       ]
+    },
+    {
+      "id": "04",
+      "category": "주방",
+      "name": "디어커스 원데이 일회용 롤 수세미 60매 ×2",
+      "option": "무형광 롤 수세미 · 60매 1개입 2개",
+      "hook": "수세미 냄새·세균 고민 끝. 한 장씩 뜯어 쓰고 바로 버리면 끝!",
+      "price": "10,800원",
+      "original_price": "13,800원",
+      "discount": "21%",
+      "main": { "label": "네이버에서 보기", "url": "https://naver.me/xcgyqfcc" },
+      "sub": [
+        { "label": "네이버 클립 영상", "url": "https://naver.me/xhPbNYao", "icon": "play" }
+      ]
     }
   ]
 }
