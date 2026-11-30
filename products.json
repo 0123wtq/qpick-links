@@ -67,6 +67,20 @@
       "sub": [
         { "label": "네이버 클립 영상", "url": "https://naver.me/xhPbNYao", "icon": "play" }
       ]
+    },
+    {
+      "id": "05",
+      "category": "주방",
+      "name": "카스 CAS 0.1g 정밀 디지털 주방저울 K-17",
+      "option": "최대 1kg · 0.1g 정밀 · SUS304 스테인리스 상판",
+      "hook": "레시피대로 했는데 맛이 매번 다르다면 계량이 문제. 0.1g까지 잡아줘요.",
+      "price": "24,800원",
+      "original_price": "29,800원",
+      "discount": "16%",
+      "main": { "label": "네이버에서 보기", "url": "https://naver.me/FiP5Wmh6" },
+      "sub": [
+        { "label": "네이버 클립 영상", "url": "https://naver.me/GmpEFN81", "icon": "play" }
+      ]
     }
   ]
 }
