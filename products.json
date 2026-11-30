@@ -2,12 +2,27 @@
   "brand": "큐픽",
   "brand_en": "Q.PICK",
   "tagline": "인스타 릴스 속 살림·자취 꿀템 모음 ✨",
-  "tagline_lines": ["인스타 릴스 속", "살림·자취 꿀템 모음 ✨"],
+  "tagline_lines": [
+    "인스타 릴스 속",
+    "살림·자취 꿀템 모음 ✨"
+  ],
   "intro": "릴스에서 소개한 꿀템 링크만 모아뒀어요. 궁금한 카드를 누르면 바로 볼 수 있어요.",
   "links": [
-    { "label": "@q.pickqpick 스레드", "url": "https://www.threads.com/@q.pickqpick", "icon": "threads" },
-    { "label": "네이버 블로그", "url": "https://blog.naver.com/kkchosm", "icon": "blog" },
-    { "label": "쿠팡 핫딜 알림방 (오픈채팅)", "url": "https://open.kakao.com/o/pxe6BzWi", "icon": "chat" }
+    {
+      "label": "@q.pickqpick 스레드",
+      "url": "https://www.threads.com/@q.pickqpick",
+      "icon": "threads"
+    },
+    {
+      "label": "네이버 블로그",
+      "url": "https://blog.naver.com/kkchosm",
+      "icon": "blog"
+    },
+    {
+      "label": "쿠팡 핫딜 알림방 (오픈채팅)",
+      "url": "https://open.kakao.com/o/pxe6BzWi",
+      "icon": "chat"
+    }
   ],
   "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "notice": "릴스 속 이미지는 AI로 생성한 연출 이미지를 포함합니다.",
@@ -21,9 +36,16 @@
       "price": "8,900원",
       "original_price": "11,000원",
       "discount": "19%",
-      "main": { "label": "쿠팡에서 보기", "url": "https://link.coupang.com/a/iY2p7ahnJQ" },
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/iY2p7ahnJQ"
+      },
       "sub": [
-        { "label": "네이버 클립 영상", "url": "https://naver.me/F5s6olOa", "icon": "play" }
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/F5s6olOa",
+          "icon": "play"
+        }
       ]
     },
     {
@@ -32,12 +54,25 @@
       "name": "디어커스 처마형 싱크대 물막이 그란데",
       "option": "실리콘 처마형 물막이 · 그란데",
       "hook": "설거지할 때 튀는 물을 다 받아줘서 바닥이 늘 말라 있어요.",
-      "price": "23,900원",
+      "price": "21,900원",
       "original_price": "36,900원",
-      "discount": "35%",
-      "main": { "label": "네이버에서 보기", "url": "https://naver.me/GbykhjVQ" },
+      "discount": "40%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mLAOs2Uu"
+      },
       "sub": [
-        { "label": "네이버 클립 영상", "url": "https://naver.me/xEX8mqxy", "icon": "play" }
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/GbykhjVQ",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/xEX8mqxy",
+          "icon": "play"
+        }
       ]
     },
     {
@@ -47,11 +82,24 @@
       "option": "28cm · 인덕션 겸용",
       "hook": "코팅 벗겨져 눌어붙는 팬 대신, 계란이 스르륵 넘어가고 설거지도 물로 쓱 끝.",
       "price": "39,900원",
-      "original_price": "83,790원",
-      "discount": "52%",
-      "main": { "label": "네이버에서 보기", "url": "https://naver.me/Gi0SKXM4" },
+      "original_price": "46,300원",
+      "discount": "14%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mM4ro592"
+      },
       "sub": [
-        { "label": "네이버 클립 영상", "url": "https://naver.me/5vJ80aFq", "icon": "play" }
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/Gi0SKXM4",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/5vJ80aFq",
+          "icon": "play"
+        }
       ]
     },
     {
@@ -60,12 +108,25 @@
       "name": "디어커스 원데이 일회용 롤 수세미 60매 ×2",
       "option": "무형광 롤 수세미 · 60매 1개입 2개",
       "hook": "수세미 냄새·세균 고민 끝. 한 장씩 뜯어 쓰고 바로 버리면 끝!",
-      "price": "10,800원",
-      "original_price": "13,800원",
-      "discount": "21%",
-      "main": { "label": "네이버에서 보기", "url": "https://naver.me/xcgyqfcc" },
+      "price": "9,310원",
+      "original_price": "18,000원",
+      "discount": "48%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mOqCjnr2"
+      },
       "sub": [
-        { "label": "네이버 클립 영상", "url": "https://naver.me/xhPbNYao", "icon": "play" }
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/xcgyqfcc",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/xhPbNYao",
+          "icon": "play"
+        }
       ]
     },
     {
@@ -74,12 +135,23 @@
       "name": "카스 CAS 0.1g 정밀 디지털 주방저울 K-17",
       "option": "최대 1kg · 0.1g 정밀 · SUS304 스테인리스 상판",
       "hook": "레시피대로 했는데 맛이 매번 다르다면 계량이 문제. 0.1g까지 잡아줘요.",
-      "price": "24,800원",
-      "original_price": "29,800원",
-      "discount": "16%",
-      "main": { "label": "네이버에서 보기", "url": "https://naver.me/FiP5Wmh6" },
+      "price": "29,800원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mPHVSA5A"
+      },
       "sub": [
-        { "label": "네이버 클립 영상", "url": "https://naver.me/GmpEFN81", "icon": "play" }
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/FiP5Wmh6",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/GmpEFN81",
+          "icon": "play"
+        }
       ]
     }
   ]

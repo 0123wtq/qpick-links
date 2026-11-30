@@ -84,10 +84,11 @@ def card(p: dict, index: int) -> str:
             f'rel="sponsored noopener noreferrer">{BAG_ICON}<span>{E(main.get("label", "상품 보기"))}</span></a>'
         )
     for s in p.get("sub") or []:
-        icon = PLAY_ICON if s.get("icon") == "play" else LINK_ICON
+        icon = {"play": PLAY_ICON, "bag": BAG_ICON}.get(s.get("icon"), LINK_ICON)
+        rel = "sponsored noopener noreferrer" if s.get("sponsored") else "noopener noreferrer"
         parts.append(
             f'  <a class="btn btn-sub" href="{E(s["url"], quote=True)}" target="_blank" '
-            f'rel="noopener noreferrer">{icon}<span>{E(s.get("label", "영상 보기"))}</span></a>'
+            f'rel="{rel}">{icon}<span>{E(s.get("label", "영상 보기"))}</span></a>'
         )
     parts.append("</article>")
     return "\n".join("    " + line if line else line for line in "\n".join(parts).split("\n"))
