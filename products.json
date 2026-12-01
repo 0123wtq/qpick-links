@@ -153,6 +153,33 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "06",
+      "category": "주방",
+      "name": "포그누 세라믹 코팅 텀블러 600ml",
+      "option": "600ml · 완전밀폐 · 세라믹 코팅 · 차량 컵홀더",
+      "hook": "가방에 눕혀도 안 새고, 커피 냄새가 배지 않는 600ml 완전밀폐 텀블러.",
+      "price": "39,800원",
+      "original_price": "54,900원",
+      "discount": "27%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i7eKSxxpsW"
+      },
+      "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/GZDeR5HB",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/GqfC5JOs",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
