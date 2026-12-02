@@ -180,6 +180,29 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "07",
+      "category": "주방",
+      "name": "글러브센스 일회용 라텍스장갑 100매",
+      "option": "100매 · 식품용 라텍스 · 두께감 있는 타입",
+      "hook": "한 장 꺼내 쓰고 버리면 끝. 뜨거운 물과 기름때를 그대로 막아줘요.",
+      "price": "7,900원",
+      "original_price": "16,500원",
+      "discount": "52%",
+      "main": {
+        "label": "네이버에서 보기",
+        "url": "https://naver.me/GDQlBocU",
+        "icon": "bag",
+        "sponsored": true
+      },
+      "sub": [
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/FAA0CuEr",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
