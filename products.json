@@ -254,6 +254,33 @@
      "icon": "play"
     }
    ]
+  },
+  {
+   "id": "10",
+   "category": "여행",
+   "emoji": "📚",
+   "name": "디스 이즈 도쿄 (2026~2027)",
+   "option": "2026~2027 최신판 · 일본 도쿄 가이드북",
+   "hook": "명소·골목 코스부터 최신 교통·결제·환전 팁까지 한 권에. 첫 도쿄 여행 준비를 이 책 한 권으로 끝내요.",
+   "price": "18,900원",
+   "original_price": "21,000원",
+   "discount": "10%",
+   "main": {
+    "label": "쿠팡에서 보기",
+    "url": "https://link.coupang.com/a/jeBymlJCii"
+   },
+   "sub": [
+    {
+     "label": "사봄가봄 쇼츠",
+     "url": "https://youtube.com/shorts/Povp1hOHE8o",
+     "icon": "play"
+    },
+    {
+     "label": "인스타 릴스",
+     "url": "https://www.instagram.com/p/DgkO9KtADuN/",
+     "icon": "play"
+    }
+   ]
   }
  ]
 }
