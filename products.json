@@ -308,6 +308,33 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "12",
+      "category": "생활",
+      "emoji": "🧸",
+      "name": "애프터식스 겨울숲 고밀도2겹 밍크담요 무릎담요",
+      "option": "특대형 200×150cm · 아이보리 · 2겹 밍크 1장",
+      "hook": "소파에 앉으면 다리부터 시린 겨울, 두툼한 2겹 밍크로 무릎부터 발끝까지 감싸요.",
+      "price": "25,600원",
+      "original_price": "54,900원",
+      "discount": "53%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/je5135lAwS"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/-u_NWV1_plA",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/DgoQapTgpF5/",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
