@@ -335,6 +335,139 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "13",
+      "category": "장난감",
+      "emoji": "🔴",
+      "name": "타카라토미 카메라로 링크 포켓몬 도감 스마트 로토무",
+      "option": "포켓몬 500마리 수록 · 파르데아 지방까지 · 31가지 앱",
+      "hook": "카메라로 색을 비추면 그 포켓몬이 나타나는, 손에 쏙 들어오는 진짜 도감이에요.",
+      "price": "127,280원",
+      "original_price": "131,490원",
+      "discount": "3%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheKoWFEYK"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/rt5y4jQ8ABI",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgod6tsA2ZQ/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "category": "주방",
+      "emoji": "🍳",
+      "name": "퀸센스 인덕션 무쇠 주물 후라이팬 28cm",
+      "option": "28cm · 인덕션·가스 어떤 열원이든",
+      "hook": "가격도 무게도 부담이던 무쇠팬, 28cm를 16,400원에. 계란도 고기도 겉은 바삭 속은 촉촉.",
+      "price": "16,400원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheqAKSG9A"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/Cjsusvn7tOg",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/DgoeIvPAJkE/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "category": "생활",
+      "emoji": "👕",
+      "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "option": "물통 0.28L · 브러시 2종 + 파우치",
+      "hook": "다리미판 없이 걸어둔 옷에 그대로 스팀. 한 달에 1만 명이 산 핸디형 다리미.",
+      "price": "26,990원",
+      "original_price": "59,900원",
+      "discount": "54%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jhet8cNqV2"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/0XwBRG-Mw0I",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/DgoeP-mA09t/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "category": "취미",
+      "emoji": "🎤",
+      "name": "로이체 무선 블루투스 마이크 BTS-30KM (블랙)",
+      "option": "파우치·케이블 구성 · 블랙 / 로즈골드 / 핑크",
+      "hook": "선 없이 바로 연결하는 핸드형 무선 마이크. 집이 그대로 노래방이 돼요.",
+      "price": "19,900원",
+      "original_price": "24,500원",
+      "discount": "18%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jhev3RvqMK"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/boS6yUybEMY",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/DgoeW89AdBg/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "category": "차량",
+      "emoji": "☕",
+      "name": "벤오토 2in1 차량용 사이즈 조절 컵홀더",
+      "option": "8cm~11cm 조절 · 블랙 1개",
+      "hook": "큰 텀블러도 작은 컵도 흔들림 없이. 2개 사면 1,900원 절약이에요.",
+      "price": "14,600원",
+      "original_price": "25,000원",
+      "discount": "41%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jhexZCSr5U"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/4MmgQn9nb2k",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgoee_9AtZr/",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
