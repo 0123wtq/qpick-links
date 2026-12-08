@@ -1,500 +1,629 @@
 {
- "brand": "큐픽",
- "brand_en": "Q.PICK",
- "tagline": "인스타 릴스 속 살림·자취 꿀템 모음 ✨",
- "tagline_lines": [
-  "인스타 릴스 속",
-  "살림·자취 꿀템 모음 ✨"
- ],
- "intro": "릴스에서 소개한 꿀템 링크만 모아뒀어요. 궁금한 카드를 누르면 바로 볼 수 있어요.",
- "links": [
-  {
-   "label": "@q.pickqpick 스레드",
-   "url": "https://www.threads.com/@q.pickqpick",
-   "icon": "threads"
-  },
-  {
-   "label": "네이버 블로그",
-   "url": "https://blog.naver.com/kkchosm",
-   "icon": "blog"
-  },
-  {
-   "label": "쿠팡 핫딜 알림방 (오픈채팅)",
-   "url": "https://open.kakao.com/o/pxe6BzWi",
-   "icon": "chat"
-  }
- ],
- "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
- "notice": "릴스 속 이미지는 AI로 생성한 연출 이미지를 포함합니다.",
- "products": [
-  {
-   "id": "01",
-   "category": "주방",
-   "name": "하루의공간 인덕션 보호 실리콘 매트",
-   "option": "20cm · 화이트",
-   "hook": "국물 넘침·상판 긁힘 방지, 물로 쓱 닦으면 끝!",
-   "price": "8,900원",
-   "original_price": "11,000원",
-   "discount": "19%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/iY2p7ahnJQ"
-   },
-   "sub": [
+  "brand": "큐픽",
+  "brand_en": "Q.PICK",
+  "tagline": "인스타 릴스 속 살림·자취 꿀템 모음 ✨",
+  "tagline_lines": [
+    "인스타 릴스 속",
+    "살림·자취 꿀템 모음 ✨"
+  ],
+  "intro": "릴스에서 소개한 꿀템 링크만 모아뒀어요. 궁금한 카드를 누르면 바로 볼 수 있어요.",
+  "links": [
     {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/F5s6olOa",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "02",
-   "category": "주방",
-   "name": "디어커스 처마형 싱크대 물막이 그란데",
-   "option": "실리콘 처마형 물막이 · 그란데",
-   "hook": "설거지할 때 튀는 물을 다 받아줘서 바닥이 늘 말라 있어요.",
-   "price": "21,900원",
-   "original_price": "36,900원",
-   "discount": "40%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/i6mLAOs2Uu"
-   },
-   "sub": [
-    {
-     "label": "네이버에서 보기",
-     "url": "https://naver.me/GbykhjVQ",
-     "icon": "bag",
-     "sponsored": true
+      "label": "@q.pickqpick 스레드",
+      "url": "https://www.threads.com/@q.pickqpick",
+      "icon": "threads"
     },
     {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/xEX8mqxy",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "03",
-   "category": "주방",
-   "name": "실바트 까리노 IH 인덕션 프라이팬 28cm",
-   "option": "28cm · 인덕션 겸용",
-   "hook": "코팅 벗겨져 눌어붙는 팬 대신, 계란이 스르륵 넘어가고 설거지도 물로 쓱 끝.",
-   "price": "39,900원",
-   "original_price": "46,300원",
-   "discount": "14%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/i6mM4ro592"
-   },
-   "sub": [
-    {
-     "label": "네이버에서 보기",
-     "url": "https://naver.me/Gi0SKXM4",
-     "icon": "bag",
-     "sponsored": true
+      "label": "네이버 블로그",
+      "url": "https://blog.naver.com/kkchosm",
+      "icon": "blog"
     },
     {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/5vJ80aFq",
-     "icon": "play"
+      "label": "쿠팡 핫딜 알림방 (오픈채팅)",
+      "url": "https://open.kakao.com/o/pxe6BzWi",
+      "icon": "chat"
     }
-   ]
-  },
-  {
-   "id": "04",
-   "category": "주방",
-   "name": "디어커스 원데이 일회용 롤 수세미 60매 ×2",
-   "option": "무형광 롤 수세미 · 60매 1개입 2개",
-   "hook": "수세미 냄새·세균 고민 끝. 한 장씩 뜯어 쓰고 바로 버리면 끝!",
-   "price": "9,310원",
-   "original_price": "18,000원",
-   "discount": "48%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/i6mOqCjnr2"
-   },
-   "sub": [
+  ],
+  "disclosure": "이 페이지의 상품 링크는 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "notice": "릴스 속 이미지는 AI로 생성한 연출 이미지를 포함합니다.",
+  "products": [
     {
-     "label": "네이버에서 보기",
-     "url": "https://naver.me/xcgyqfcc",
-     "icon": "bag",
-     "sponsored": true
+      "id": "01",
+      "category": "주방",
+      "name": "하루의공간 인덕션 보호 실리콘 매트",
+      "option": "20cm · 화이트",
+      "hook": "국물 넘침·상판 긁힘 방지, 물로 쓱 닦으면 끝!",
+      "price": "8,900원",
+      "original_price": "11,000원",
+      "discount": "19%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/iY2p7ahnJQ"
+      },
+      "sub": [
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/F5s6olOa",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/xhPbNYao",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "05",
-   "category": "주방",
-   "name": "카스 CAS 0.1g 정밀 디지털 주방저울 K-17",
-   "option": "최대 1kg · 0.1g 정밀 · SUS304 스테인리스 상판",
-   "hook": "레시피대로 했는데 맛이 매번 다르다면 계량이 문제. 0.1g까지 잡아줘요.",
-   "price": "29,800원",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/i6mPHVSA5A"
-   },
-   "sub": [
-    {
-     "label": "네이버에서 보기",
-     "url": "https://naver.me/FiP5Wmh6",
-     "icon": "bag",
-     "sponsored": true
+      "id": "02",
+      "category": "주방",
+      "name": "디어커스 처마형 싱크대 물막이 그란데",
+      "option": "실리콘 처마형 물막이 · 그란데",
+      "hook": "설거지할 때 튀는 물을 다 받아줘서 바닥이 늘 말라 있어요.",
+      "price": "21,900원",
+      "original_price": "36,900원",
+      "discount": "40%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mLAOs2Uu"
+      },
+      "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/GbykhjVQ",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/xEX8mqxy",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/GmpEFN81",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "06",
-   "category": "주방",
-   "name": "포그누 세라믹 코팅 텀블러 600ml",
-   "option": "600ml · 완전밀폐 · 세라믹 코팅 · 차량 컵홀더",
-   "hook": "가방에 눕혀도 안 새고, 커피 냄새가 배지 않는 600ml 완전밀폐 텀블러.",
-   "price": "39,800원",
-   "original_price": "54,900원",
-   "discount": "27%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/i7eKSxxpsW"
-   },
-   "sub": [
-    {
-     "label": "네이버에서 보기",
-     "url": "https://naver.me/GZDeR5HB",
-     "icon": "bag",
-     "sponsored": true
+      "id": "03",
+      "category": "주방",
+      "name": "실바트 까리노 IH 인덕션 프라이팬 28cm",
+      "option": "28cm · 인덕션 겸용",
+      "hook": "코팅 벗겨져 눌어붙는 팬 대신, 계란이 스르륵 넘어가고 설거지도 물로 쓱 끝.",
+      "price": "39,900원",
+      "original_price": "46,300원",
+      "discount": "14%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mM4ro592"
+      },
+      "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/Gi0SKXM4",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/5vJ80aFq",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/GqfC5JOs",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "07",
-   "category": "주방",
-   "name": "글러브센스 일회용 라텍스장갑 100매",
-   "option": "100매 · 식품용 라텍스 · 두께감 있는 타입",
-   "hook": "한 장 꺼내 쓰고 버리면 끝. 뜨거운 물과 기름때를 그대로 막아줘요.",
-   "price": "7,900원",
-   "original_price": "16,500원",
-   "discount": "52%",
-   "main": {
-    "label": "네이버에서 보기",
-    "url": "https://naver.me/GDQlBocU",
-    "icon": "bag",
-    "sponsored": true
-   },
-   "sub": [
-    {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/FAA0CuEr",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "08",
-   "category": "리빙",
-   "name": "듀플렉스 무드등 초음파 가습기 3.5L",
-   "option": "3.5L · DP-G50UH · 무소음 · 통세척",
-   "hook": "밤새 마르는 목, 3.5L 대용량에 무드등까지. 초음파라 잘 때도 조용해요.",
-   "price": "23,800원",
-   "original_price": "36,900원",
-   "discount": "35%",
-   "main": {
-    "label": "네이버에서 보기",
-    "url": "https://naver.me/Gow4XRKk",
-    "icon": "bag",
-    "sponsored": true
-   },
-   "sub": [
-    {
-     "label": "네이버 클립 영상",
-     "url": "https://naver.me/Fet32mxd",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "09",
-   "category": "욕실",
-   "name": "디어커스 누볼라 물빠짐 욕실화",
-   "option": "물 빠짐 구멍 25개 · EVA · 미끄럼방지 · 단품",
-   "hook": "샤워 후 축축한 욕실화 끝. 물 빠짐 구멍 25개, EVA라 가볍고 물이 바로 빠져요.",
-   "price": "20,900원",
-   "original_price": "29,800원",
-   "discount": "29%",
-   "main": {
-    "label": "네이버에서 보기",
-    "url": "https://brand.naver.com/dearcus/products/3562779808",
-    "icon": "bag",
-    "sponsored": false
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/4qcot9HHWe4",
-     "icon": "play"
+      "id": "04",
+      "category": "주방",
+      "name": "디어커스 원데이 일회용 롤 수세미 60매 ×2",
+      "option": "무형광 롤 수세미 · 60매 1개입 2개",
+      "hook": "수세미 냄새·세균 고민 끝. 한 장씩 뜯어 쓰고 바로 버리면 끝!",
+      "price": "9,310원",
+      "original_price": "18,000원",
+      "discount": "48%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mOqCjnr2"
+      },
+      "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/xcgyqfcc",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/xhPbNYao",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/p/DgjIMZVg5Kp/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "10",
-   "category": "여행",
-   "emoji": "📚",
-   "name": "디스 이즈 도쿄 (2026~2027)",
-   "option": "2026~2027 최신판 · 일본 도쿄 가이드북",
-   "hook": "명소·골목 코스부터 최신 교통·결제·환전 팁까지 한 권에. 첫 도쿄 여행 준비를 이 책 한 권으로 끝내요.",
-   "price": "18,900원",
-   "original_price": "21,000원",
-   "discount": "10%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/jeBymlJCii"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/Povp1hOHE8o",
-     "icon": "play"
+      "id": "05",
+      "category": "주방",
+      "name": "카스 CAS 0.1g 정밀 디지털 주방저울 K-17",
+      "option": "최대 1kg · 0.1g 정밀 · SUS304 스테인리스 상판",
+      "hook": "레시피대로 했는데 맛이 매번 다르다면 계량이 문제. 0.1g까지 잡아줘요.",
+      "price": "29,800원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6mPHVSA5A"
+      },
+      "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/FiP5Wmh6",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/GmpEFN81",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/p/DgkO9KtADuN/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "11",
-   "category": "생활",
-   "emoji": "🧴",
-   "name": "블랑코클리닝 곰팡이제거제 실내전용 200ml",
-   "option": "200ml · 1개 · 솔 일체형 튜브",
-   "hook": "결로로 창틀·벽지에 올라온 검은 곰팡이, 바르고 잠시 두었다 닦으면 끝이에요.",
-   "price": "19,900원",
-   "original_price": "28,000원",
-   "discount": "28%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/je5Z11sDYq"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/u3s2rELWwlg",
-     "icon": "play"
+      "id": "06",
+      "category": "주방",
+      "name": "포그누 세라믹 코팅 텀블러 600ml",
+      "option": "600ml · 완전밀폐 · 세라믹 코팅 · 차량 컵홀더",
+      "hook": "가방에 눕혀도 안 새고, 커피 냄새가 배지 않는 600ml 완전밀폐 텀블러.",
+      "price": "39,800원",
+      "original_price": "54,900원",
+      "discount": "27%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i7eKSxxpsW"
+      },
+      "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/GZDeR5HB",
+          "icon": "bag",
+          "sponsored": true
+        },
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/GqfC5JOs",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/p/DglsQ-rA2sX/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "12",
-   "category": "생활",
-   "emoji": "🧸",
-   "name": "애프터식스 겨울숲 고밀도2겹 밍크담요 무릎담요",
-   "option": "특대형 200×150cm · 아이보리 · 2겹 밍크 1장",
-   "hook": "소파에 앉으면 다리부터 시린 겨울, 두툼한 2겹 밍크로 무릎부터 발끝까지 감싸요.",
-   "price": "25,600원",
-   "original_price": "54,900원",
-   "discount": "53%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/je5135lAwS"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/-u_NWV1_plA",
-     "icon": "play"
+      "id": "07",
+      "category": "주방",
+      "name": "글러브센스 일회용 라텍스장갑 100매",
+      "option": "100매 · 식품용 라텍스 · 두께감 있는 타입",
+      "hook": "한 장 꺼내 쓰고 버리면 끝. 뜨거운 물과 기름때를 그대로 막아줘요.",
+      "price": "7,900원",
+      "original_price": "16,500원",
+      "discount": "52%",
+      "main": {
+        "label": "네이버에서 보기",
+        "url": "https://naver.me/GDQlBocU",
+        "icon": "bag",
+        "sponsored": true
+      },
+      "sub": [
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/FAA0CuEr",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/p/DgoQapTgpF5/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "13",
-   "category": "장난감",
-   "emoji": "🔴",
-   "name": "타카라토미 카메라로 링크 포켓몬 도감 스마트 로토무",
-   "option": "포켓몬 500마리 수록 · 파르데아 지방까지 · 31가지 앱",
-   "hook": "카메라로 색을 비추면 그 포켓몬이 나타나는, 손에 쏙 들어오는 진짜 도감이에요.",
-   "price": "127,280원",
-   "original_price": "131,490원",
-   "discount": "3%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/jheKoWFEYK"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/rt5y4jQ8ABI",
-     "icon": "play"
+      "id": "08",
+      "category": "리빙",
+      "name": "듀플렉스 무드등 초음파 가습기 3.5L",
+      "option": "3.5L · DP-G50UH · 무소음 · 통세척",
+      "hook": "밤새 마르는 목, 3.5L 대용량에 무드등까지. 초음파라 잘 때도 조용해요.",
+      "price": "23,800원",
+      "original_price": "36,900원",
+      "discount": "35%",
+      "main": {
+        "label": "네이버에서 보기",
+        "url": "https://naver.me/Gow4XRKk",
+        "icon": "bag",
+        "sponsored": true
+      },
+      "sub": [
+        {
+          "label": "네이버 클립 영상",
+          "url": "https://naver.me/Fet32mxd",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/reel/Dgod6tsA2ZQ/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "14",
-   "category": "주방",
-   "emoji": "🍳",
-   "name": "퀸센스 인덕션 무쇠 주물 후라이팬 28cm",
-   "option": "28cm · 인덕션·가스 어떤 열원이든",
-   "hook": "가격도 무게도 부담이던 무쇠팬, 28cm를 16,400원에. 계란도 고기도 겉은 바삭 속은 촉촉.",
-   "price": "16,400원",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/jheqAKSG9A"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/Cjsusvn7tOg",
-     "icon": "play"
+      "id": "09",
+      "category": "욕실",
+      "name": "디어커스 누볼라 물빠짐 욕실화",
+      "option": "물 빠짐 구멍 25개 · EVA · 미끄럼방지 · 단품",
+      "hook": "샤워 후 축축한 욕실화 끝. 물 빠짐 구멍 25개, EVA라 가볍고 물이 바로 빠져요.",
+      "price": "20,900원",
+      "original_price": "29,800원",
+      "discount": "29%",
+      "main": {
+        "label": "네이버에서 보기",
+        "url": "https://brand.naver.com/dearcus/products/3562779808",
+        "icon": "bag",
+        "sponsored": false
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/4qcot9HHWe4",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/DgjIMZVg5Kp/",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/reel/DgoeIvPAJkE/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "15",
-   "category": "생활",
-   "emoji": "👕",
-   "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
-   "option": "물통 0.28L · 브러시 2종 + 파우치",
-   "hook": "다리미판 없이 걸어둔 옷에 그대로 스팀. 한 달에 1만 명이 산 핸디형 다리미.",
-   "price": "26,990원",
-   "original_price": "59,900원",
-   "discount": "54%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/jhet8cNqV2"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/0XwBRG-Mw0I",
-     "icon": "play"
+      "id": "10",
+      "category": "여행",
+      "emoji": "📚",
+      "name": "디스 이즈 도쿄 (2026~2027)",
+      "option": "2026~2027 최신판 · 일본 도쿄 가이드북",
+      "hook": "명소·골목 코스부터 최신 교통·결제·환전 팁까지 한 권에. 첫 도쿄 여행 준비를 이 책 한 권으로 끝내요.",
+      "price": "18,900원",
+      "original_price": "21,000원",
+      "discount": "10%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jeBymlJCii"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/Povp1hOHE8o",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/DgkO9KtADuN/",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/reel/DgoeP-mA09t/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "16",
-   "category": "취미",
-   "emoji": "🎤",
-   "name": "로이체 무선 블루투스 마이크 BTS-30KM (블랙)",
-   "option": "파우치·케이블 구성 · 블랙 / 로즈골드 / 핑크",
-   "hook": "선 없이 바로 연결하는 핸드형 무선 마이크. 집이 그대로 노래방이 돼요.",
-   "price": "19,900원",
-   "original_price": "24,500원",
-   "discount": "18%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/jhev3RvqMK"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/boS6yUybEMY",
-     "icon": "play"
+      "id": "11",
+      "category": "생활",
+      "emoji": "🧴",
+      "name": "블랑코클리닝 곰팡이제거제 실내전용 200ml",
+      "option": "200ml · 1개 · 솔 일체형 튜브",
+      "hook": "결로로 창틀·벽지에 올라온 검은 곰팡이, 바르고 잠시 두었다 닦으면 끝이에요.",
+      "price": "19,900원",
+      "original_price": "28,000원",
+      "discount": "28%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/je5Z11sDYq"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/u3s2rELWwlg",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/DglsQ-rA2sX/",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/reel/DgoeW89AdBg/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "17",
-   "category": "차량",
-   "emoji": "☕",
-   "name": "벤오토 2in1 차량용 사이즈 조절 컵홀더",
-   "option": "8cm~11cm 조절 · 블랙 1개",
-   "hook": "큰 텀블러도 작은 컵도 흔들림 없이. 2개 사면 1,900원 절약이에요.",
-   "price": "14,600원",
-   "original_price": "25,000원",
-   "discount": "41%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/jhexZCSr5U"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/4MmgQn9nb2k",
-     "icon": "play"
+      "id": "12",
+      "category": "생활",
+      "emoji": "🧸",
+      "name": "애프터식스 겨울숲 고밀도2겹 밍크담요 무릎담요",
+      "option": "특대형 200×150cm · 아이보리 · 2겹 밍크 1장",
+      "hook": "소파에 앉으면 다리부터 시린 겨울, 두툼한 2겹 밍크로 무릎부터 발끝까지 감싸요.",
+      "price": "25,600원",
+      "original_price": "54,900원",
+      "discount": "53%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/je5135lAwS"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/-u_NWV1_plA",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/DgoQapTgpF5/",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/reel/Dgoee_9AtZr/",
-     "icon": "play"
-    }
-   ]
-  },
-  {
-   "id": "18",
-   "category": "주방",
-   "emoji": "🍵",
-   "name": "키친아트 대용량 보온 티포트 1.8L",
-   "option": "KAEP-8520 · 1.8L · 혼합색상",
-   "hook": "한 번 끓이면 보온으로 하루 종일. 1.8L 대용량이라 온 가족 차를 한 번에.",
-   "price": "29,900원",
-   "original_price": "39,900원",
-   "discount": "25%",
-   "main": {
-    "label": "쿠팡에서 보기",
-    "url": "https://link.coupang.com/a/i6NVZ7QJjg"
-   },
-   "sub": [
-    {
-     "label": "사봄가봄 쇼츠",
-     "url": "https://youtube.com/shorts/vddFrlArK18",
-     "icon": "play"
+      "id": "13",
+      "category": "장난감",
+      "emoji": "🔴",
+      "name": "타카라토미 카메라로 링크 포켓몬 도감 스마트 로토무",
+      "option": "포켓몬 500마리 수록 · 파르데아 지방까지 · 31가지 앱",
+      "hook": "카메라로 색을 비추면 그 포켓몬이 나타나는, 손에 쏙 들어오는 진짜 도감이에요.",
+      "price": "127,280원",
+      "original_price": "131,490원",
+      "discount": "3%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheKoWFEYK"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/rt5y4jQ8ABI",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgod6tsA2ZQ/",
+          "icon": "play"
+        }
+      ]
     },
     {
-     "label": "인스타 릴스",
-     "url": "https://www.instagram.com/p/Dgq1pTYg03l/",
-     "icon": "play"
+      "id": "14",
+      "category": "주방",
+      "emoji": "🍳",
+      "name": "퀸센스 인덕션 무쇠 주물 후라이팬 28cm",
+      "option": "28cm · 인덕션·가스 어떤 열원이든",
+      "hook": "가격도 무게도 부담이던 무쇠팬, 28cm를 16,400원에. 계란도 고기도 겉은 바삭 속은 촉촉.",
+      "price": "16,400원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheqAKSG9A"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/Cjsusvn7tOg",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/DgoeIvPAJkE/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "category": "생활",
+      "emoji": "👕",
+      "name": "홈플래닛 핸디형 스탠드 스팀다리미 MW-801",
+      "option": "물통 0.28L · 브러시 2종 + 파우치",
+      "hook": "다리미판 없이 걸어둔 옷에 그대로 스팀. 한 달에 1만 명이 산 핸디형 다리미.",
+      "price": "26,990원",
+      "original_price": "59,900원",
+      "discount": "54%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jhet8cNqV2"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/0XwBRG-Mw0I",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/DgoeP-mA09t/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "category": "취미",
+      "emoji": "🎤",
+      "name": "로이체 무선 블루투스 마이크 BTS-30KM (블랙)",
+      "option": "파우치·케이블 구성 · 블랙 / 로즈골드 / 핑크",
+      "hook": "선 없이 바로 연결하는 핸드형 무선 마이크. 집이 그대로 노래방이 돼요.",
+      "price": "19,900원",
+      "original_price": "24,500원",
+      "discount": "18%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jhev3RvqMK"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/boS6yUybEMY",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/DgoeW89AdBg/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "category": "차량",
+      "emoji": "☕",
+      "name": "벤오토 2in1 차량용 사이즈 조절 컵홀더",
+      "option": "8cm~11cm 조절 · 블랙 1개",
+      "hook": "큰 텀블러도 작은 컵도 흔들림 없이. 2개 사면 1,900원 절약이에요.",
+      "price": "14,600원",
+      "original_price": "25,000원",
+      "discount": "41%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jhexZCSr5U"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/4MmgQn9nb2k",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgoee_9AtZr/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "category": "주방",
+      "emoji": "🍵",
+      "name": "키친아트 대용량 보온 티포트 1.8L",
+      "option": "KAEP-8520 · 1.8L · 혼합색상",
+      "hook": "한 번 끓이면 보온으로 하루 종일. 1.8L 대용량이라 온 가족 차를 한 번에.",
+      "price": "29,900원",
+      "original_price": "39,900원",
+      "discount": "25%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6NVZ7QJjg"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/vddFrlArK18",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/Dgq1pTYg03l/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "category": "생활",
+      "emoji": "🧺",
+      "name": "스타리움 무타공 흡착 접이식 원룸 빨래 건조대 (블랙)",
+      "option": "블랙 · 7.5×29×35cm",
+      "hook": "못 안 박고 붙이는 접이식 건조대. 수건도 옷걸이도 걸고, 안 쓸 땐 얇게 접어 둬요.",
+      "price": "9,340원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jhez36DBkq"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/PmYuFl4_LLE",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgq4pOtgbKx/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "category": "생활",
+      "emoji": "🚿",
+      "name": "미니플랜 무타공 욕실선반 스텐 접착식 (실버)",
+      "option": "실버 · 32×12.5×7.5cm · SUS304 · 후크 6개",
+      "hook": "구멍 안 뚫는 스텐 욕실선반. 물기 있는 욕실에서도 후크 6개로 넉넉하게 수납해요.",
+      "price": "15,900원",
+      "original_price": "25,900원",
+      "discount": "쿠폰할인",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheBVxRDoW"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/CZEtS54oM5w",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgq465ugwG6/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "category": "취미",
+      "emoji": "📷",
+      "name": "Cwatcun CB490 하드쉘 카메라 파우치 (그린)",
+      "option": "그린 · 10.5×6.5×13.5cm · 브라운·핑크 선택 가능",
+      "hook": "겉은 단단한 하드쉘, 안쪽은 푹신한 쿠션. 미니 디카를 기스 없이 들고 다녀요.",
+      "price": "11,840원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheDNCFrgG"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/nawL_7SqnZQ",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgq5REQAJVw/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "category": "가구",
+      "emoji": "🛋️",
+      "name": "모드넬 접이식 소파베드 (그레이·1인용)",
+      "option": "1인용 그레이 · 폭 65 × 길이 190cm · 쿠션 1개 · 2인용 98,800원",
+      "hook": "앉을 땐 소파, 펴면 침대. 원룸에서 소파와 침대를 하나로 쓰는 접이식 소파베드예요.",
+      "price": "1인용 74,800원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheFKJH0do"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/nEdAhPlwEY8",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgq5j_0gjxC/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "category": "인테리어",
+      "emoji": "🌿",
+      "name": "오버조이 마크라메 북유럽스타일 벽장식 (그린)",
+      "option": "그린 · 40×83cm · 그린옐로우·블루 선택 가능",
+      "hook": "손으로 엮은 마크라메 한 장이면 빈 벽이 끝. 끈 하나로 걸기만 하면 돼요.",
+      "price": "11,070원",
+      "original_price": "11,770원",
+      "discount": "5%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jheIpQHfSm"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/ohAtxAv04dQ",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/reel/Dgq597qgXhf/",
+          "icon": "play"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
