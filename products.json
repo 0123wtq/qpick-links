@@ -649,6 +649,28 @@
      "icon": "play"
     }
    ]
+  },
+  {
+   "id": "25",
+   "category": "생활",
+   "emoji": "🧺",
+   "name": "코멧 원터치 접이식 다용도 이동식 선반 (5단·화이트)",
+   "option": "5단 · 철제 · 접이식 · 바퀴 4개(브레이크 2개)",
+   "hook": "못 안 박고 펼치면 조립 1분. 5단에 다 올려도 끄덕없고, 안 쓸 땐 접어서 틈새 보관.",
+   "price": "32,540원",
+   "original_price": "69,700원",
+   "discount": "53%",
+   "main": {
+    "label": "쿠팡에서 보기",
+    "url": "https://www.coupang.com/vp/products/8336066656?itemId=24070455717"
+   },
+   "sub": [
+    {
+     "label": "인스타 릴스",
+     "url": "https://www.instagram.com/p/Dgv_OdTgnCy/",
+     "icon": "play"
+    }
+   ]
   }
  ]
 }
