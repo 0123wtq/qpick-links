@@ -671,6 +671,33 @@
      "icon": "play"
     }
    ]
+  },
+  {
+   "id": "26",
+   "category": "생활",
+   "emoji": "🧶",
+   "name": "필립스 무선 보풀제거기 GC-026 (블루)",
+   "option": "3중날 · 분당 8,800회 · AA 건전지 2개 포함 · 196g",
+   "hook": "겨울 니트 소매 보풀, 만 원대 하나로 새 옷처럼. 펴서 살살 밀면 끝이에요.",
+   "price": "11,900원",
+   "original_price": "25,000원",
+   "discount": "52%",
+   "main": {
+    "label": "쿠팡에서 보기",
+    "url": "https://www.coupang.com/vp/products/4947594003?itemId=6529631478&vendorItemId=91289787989"
+   },
+   "sub": [
+    {
+     "label": "인스타 릴스",
+     "url": "https://www.instagram.com/p/DgyjngPAVAb/",
+     "icon": "play"
+    },
+    {
+     "label": "인스타 카드뉴스",
+     "url": "https://www.instagram.com/p/DgykTnjk2UR/",
+     "icon": "play"
+    }
+   ]
   }
  ]
 }
