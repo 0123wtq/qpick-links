@@ -725,6 +725,31 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "28",
+      "category": "주방",
+      "emoji": "🍚",
+      "name": "키친아트 미니 전기밥솥 앤 찜기 (KRC-1230WS)",
+      "option": "1~3인용 · 350W · 1.4kg · 찜기 포함",
+      "hook": "한 끼 분량만 딱. 밥 위에 찜기 올려 계란찜까지 한 번에.",
+      "price": "21,900원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://www.coupang.com/vp/products/6470393386?itemId=14121258645"
+      },
+      "sub": [
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/Dg36XNug-TO/",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 카드뉴스",
+          "url": "https://www.instagram.com/p/Dg362RmCHBn/",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
