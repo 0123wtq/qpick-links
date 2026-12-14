@@ -750,6 +750,31 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "29",
+      "category": "욕실",
+      "emoji": "🚿",
+      "name": "1+1 일상up 물기순삭 규조토 욕실 발매트 (2장, A타입)",
+      "option": "40×60cm · 1+1 두 장 · 논슬립 · 세탁 가능",
+      "hook": "샤워 후 젖은 욕실 바닥, 한 장 쓰고 한 장 빨래. 두 장에 12,700원이에요.",
+      "price": "12,700원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://www.coupang.com/vp/products/8249968742?itemId=23749577417"
+      },
+      "sub": [
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/Dg6fCjyg4tH/",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 카드뉴스",
+          "url": "https://www.instagram.com/p/Dg6fdsHE-4-/",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
