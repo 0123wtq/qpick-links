@@ -9,6 +9,11 @@
   "intro": "릴스에서 소개한 꿀템 링크만 모아뒀어요. 궁금한 카드를 누르면 바로 볼 수 있어요.",
   "links": [
     {
+      "label": "🎁 Muse AI 에이전트 10억 토큰 받기 (코드: 6Z8NI0)",
+      "url": "https://muse.ai/join",
+      "icon": "gift"
+    },
+    {
       "label": "@q.pickqpick 스레드",
       "url": "https://www.threads.com/@q.pickqpick",
       "icon": "threads"
@@ -772,6 +777,33 @@
         {
           "label": "인스타 카드뉴스",
           "url": "https://www.instagram.com/p/Dg6fdsHE-4-/",
+          "icon": "play"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "category": "수납",
+      "emoji": "🧥",
+      "name": "디오디프 초대형 패딩 겨울옷 압축파우치 (2개입)",
+      "option": "2개입 1세트 · 옷걸이형 · 이중지퍼 · 투명 창 · 아우터용",
+      "hook": "겨울 패딩이 옷장 반을 먹을 때. 옷걸이째 넣고 지퍼만 잠그면 파우치 폭만큼 줄어요.",
+      "price": "37,900원",
+      "original_price": "55,900원",
+      "discount": "32%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i6NTOaQdNs"
+      },
+      "sub": [
+        {
+          "label": "인스타 릴스",
+          "url": "https://www.instagram.com/p/Dg827SaAyft/",
+          "icon": "play"
+        },
+        {
+          "label": "인스타 카드뉴스",
+          "url": "https://www.instagram.com/p/Dg83hIZE6PA/",
           "icon": "play"
         }
       ]
