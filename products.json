@@ -196,12 +196,16 @@
       "original_price": "16,500원",
       "discount": "52%",
       "main": {
-        "label": "네이버에서 보기",
-        "url": "https://naver.me/GDQlBocU",
-        "icon": "bag",
-        "sponsored": true
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jxSRYNefm0"
       },
       "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/GDQlBocU",
+          "icon": "bag",
+          "sponsored": true
+        },
         {
           "label": "네이버 클립 영상",
           "url": "https://naver.me/FAA0CuEr",
@@ -219,12 +223,16 @@
       "original_price": "36,900원",
       "discount": "35%",
       "main": {
-        "label": "네이버에서 보기",
-        "url": "https://naver.me/Gow4XRKk",
-        "icon": "bag",
-        "sponsored": true
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jxSTzzac20"
       },
       "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://naver.me/Gow4XRKk",
+          "icon": "bag",
+          "sponsored": true
+        },
         {
           "label": "네이버 클립 영상",
           "url": "https://naver.me/Fet32mxd",
@@ -242,12 +250,16 @@
       "original_price": "29,800원",
       "discount": "29%",
       "main": {
-        "label": "네이버에서 보기",
-        "url": "https://brand.naver.com/dearcus/products/3562779808",
-        "icon": "bag",
-        "sponsored": false
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jxSUrbEcsC"
       },
       "sub": [
+        {
+          "label": "네이버에서 보기",
+          "url": "https://brand.naver.com/dearcus/products/3562779808",
+          "icon": "bag",
+          "sponsored": false
+        },
         {
           "label": "사봄가봄 쇼츠",
           "url": "https://youtube.com/shorts/4qcot9HHWe4",
@@ -667,7 +679,7 @@
       "discount": "53%",
       "main": {
         "label": "쿠팡에서 보기",
-        "url": "https://www.coupang.com/vp/products/8336066656?itemId=24070455717"
+        "url": "https://link.coupang.com/a/jxSQRuRYaW"
       },
       "sub": [
         {
@@ -689,7 +701,7 @@
       "discount": "52%",
       "main": {
         "label": "쿠팡에서 보기",
-        "url": "https://www.coupang.com/vp/products/4947594003?itemId=6529631478&vendorItemId=91289787989"
+        "url": "https://link.coupang.com/a/jxSJjHmpAO"
       },
       "sub": [
         {
@@ -716,7 +728,7 @@
       "discount": "10%",
       "main": {
         "label": "쿠팡에서 보기",
-        "url": "https://www.coupang.com/vp/products/9556148460?itemId=28514737467&vendorItemId=91169946939"
+        "url": "https://link.coupang.com/a/jxSLvKMeD6"
       },
       "sub": [
         {
@@ -741,7 +753,7 @@
       "price": "21,900원",
       "main": {
         "label": "쿠팡에서 보기",
-        "url": "https://www.coupang.com/vp/products/6470393386?itemId=14121258645"
+        "url": "https://link.coupang.com/a/jxSNj7ysnc"
       },
       "sub": [
         {
@@ -766,7 +778,7 @@
       "price": "12,700원",
       "main": {
         "label": "쿠팡에서 보기",
-        "url": "https://www.coupang.com/vp/products/8249968742?itemId=23749577417"
+        "url": "https://link.coupang.com/a/jxUAFymca4"
       },
       "sub": [
         {
