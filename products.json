@@ -863,6 +863,28 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "33",
+      "category": "주방",
+      "emoji": "🫖",
+      "name": "필립스 3000 시리즈 무선 전기 주전자 HD9318/00",
+      "option": "1.7L · 1850~2200W · 무선 · 자동 전원 차단 · 분리형 거름망",
+      "hook": "아침에 물 한 잔, 5분 기다렸죠? 버튼 한 번이면 1.7L가 금방 팔팔. 무선이라 붓기도 세척도 편해요. 23,710원.",
+      "price": "23,710원",
+      "original_price": "45,000원",
+      "discount": "47%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jzr2Rwo5RI"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/qn8b82ZyefY",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
