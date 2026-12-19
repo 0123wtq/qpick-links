@@ -885,6 +885,28 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "34",
+      "category": "수납",
+      "emoji": "🔌",
+      "name": "미모호가 무타공 멀티탭 거치대 케이블 선정리",
+      "option": "블랙 · 1개 · 무타공 클램프 · 철제 거치대",
+      "hook": "책상 밑 전선, 발에 걸리면 킹받죠? 타공 없이 책상에 딱 끼우면 끝, 철제라 튼튼해요. 19,800원.",
+      "price": "19,800원",
+      "original_price": "58,900원",
+      "discount": "66%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/juKG1Lj3WC"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/awOqG4tMO4s",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
