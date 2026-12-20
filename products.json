@@ -907,6 +907,28 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "35",
+      "category": "생활",
+      "emoji": "💧",
+      "name": "물먹는하마 습기제거제 옷장용, 300g, 16개",
+      "option": "300g × 16개 · 염화칼슘 · 로켓배송",
+      "hook": "겨울 옷장, 꿉꿉한 냄새 나면? 결로로 옷장 벽에 물이 맺힐 때, 호일만 떼서 넣으면 끝. 투명 용기라 물이 차오르는 게 보여요. 22,870원.",
+      "price": "22,870원",
+      "original_price": "33,800원",
+      "discount": "32%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/juKxmk5bl6"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/6N8u9J24Uz8",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
