@@ -929,6 +929,26 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "36",
+      "category": "욕실",
+      "emoji": "🚿",
+      "name": "퓨어썸 리필 필터 샤워기용 3p (1개, 퓨어필터)",
+      "option": "3개입 · 미세 섬유 마이크로 세디먼트 필터 · 국내 제조 · 로켓배송",
+      "hook": "샤워기 필터, 반년째 그대로? 헤드 열어보면 녹물에 누렇게 변한 필터가 그대로… 퓨어썸 샤워기라면 돌려 끼우면 교체 끝. 3개입 11,900원, 1개당 약 4천 원꼴.",
+      "price": "11,900원",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/i4bAKrhbNY"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/hboZoOoyWwo",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
