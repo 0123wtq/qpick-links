@@ -949,6 +949,28 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "37",
+      "category": "주방",
+      "emoji": "🫧",
+      "name": "홈스타 보글보글 발포 배수구 세정제, 120g, 10개",
+      "option": "120g × 10개 · 분말(과립)형 · 로켓배송",
+      "hook": "싱크대 배수구 냄새, 한 달 두면 날파리까지? 가루 한 포 붓고 물 한 컵 부으면 보글보글 거품이 속까지 파고들어요. 3~4시간 뒤 헹구면 끝, 솔질도 필요 없어요. 10개 31,200원, 한 통 3,120원꼴.",
+      "price": "31,200원",
+      "original_price": "49,000원",
+      "discount": "36%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jF5EhgTrFI"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/FzuXptI-wdE",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
