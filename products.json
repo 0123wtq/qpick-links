@@ -981,6 +981,28 @@
           "icon": "play"
         }
       ]
+    },
+    {
+      "id": "38",
+      "category": "생활",
+      "emoji": "🔥",
+      "name": "시프이컴 PTC 미니 온풍기, CIF-FH04W, 우드",
+      "option": "CIF-FH04W · 우드 · 500W · 상하 90도 각도 조절 · 로켓배송",
+      "hook": "전기차·병원에서 쓰던 PTC 히터 방식이 이렇게 작아졌어요. 보통 온풍기 1,500~2,000W인데 이건 딱 500W, 상하 90도로 꺾여서 손도 발도 따뜻해요. 정가 39,900원 → 16,490원.",
+      "price": "16,490원",
+      "original_price": "39,900원",
+      "discount": "58%",
+      "main": {
+        "label": "쿠팡에서 보기",
+        "url": "https://link.coupang.com/a/jHKqXy1wGW"
+      },
+      "sub": [
+        {
+          "label": "사봄가봄 쇼츠",
+          "url": "https://youtube.com/shorts/B33OU3o3Wxo",
+          "icon": "play"
+        }
+      ]
     }
   ]
 }
